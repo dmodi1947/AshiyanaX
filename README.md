@@ -1,4 +1,4 @@
-[Live site URL](https://newcapitalwebsite.netlify.app/)
+
 
 # Real Estate Website
 
