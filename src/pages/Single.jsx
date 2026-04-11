@@ -11,7 +11,7 @@ import HeroSection from "../components/heroSection/HeroSection";
 import Container from "../components/Container";
 import Button from "../components/Button";
 
-import villa from "../Assets/villa.jpg";
+import villa from "../Assets/Villa.jpg";
 import apartment from "../Assets/Apartment.jpg";
 import hotelApartment from "../Assets/hotel-apartment.jpg";
 import commercial from "../Assets/commercial-1.jpg";
