@@ -1,4 +1,4 @@
-import image1 from "../Assets/villa.jpg";
+import image1 from "../Assets/Villa.jpg";
 import image2 from "../Assets/Apartment.jpg";
 import image3 from "../Assets/hotel-apartment.jpg";
 import image4 from "../Assets/commercial-1.jpg";
@@ -11,7 +11,7 @@ import phone from "../Assets/phone.png";
 import email from "../Assets/email.png";
 import location from "../Assets/location-1.png";
 
-import villa1 from "../Assets/villa1.jpg";
+import villa1 from "../Assets/Villa1.jpg";
 import villa2 from "../Assets/villa2.jpg";
 import villa3 from "../Assets/villa3.jpeg";
 import villa4 from "../Assets/villa4.jpeg";
